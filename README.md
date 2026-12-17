@@ -217,5 +217,4 @@ Full outputs and source tables are saved in [`evaluation/results.md`](evaluation
 - **Multi-page cash flow / table continuations:** Very long statements split across chunks (e.g., AGEL FY24 Consolidated Cash Flow bottom line at the end of p. 420) may require increasing `topK` or linking adjacent page-continuation chunks at retrieval time.
 - **In-memory cold start:** Loading `10.13 MB` + building the BM25 index takes ~100–200ms on Vercel cold start; for >100k chunks, migrating to Chroma Cloud or pgvector is recommended.
 - **Charts & infographics:** Pages containing embedded charts without text tables rely on Gemini Vision OCR transcriptions; adding structured chart-to-JSON extraction would further improve visual KPI accuracy.
-#   F i n S i g h t - R A G  
- 
+#
