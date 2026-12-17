@@ -92,15 +92,15 @@ function buildPdfHref(documentName: string, page: number): string {
   return `/api/pdf/${encodeURIComponent(documentName)}?page=${page}#page=${page}`;
 }
 
-/** Turn inline citations like [1] or [2, 3] into clickable [filename, p.N] links. */
+/** Turn inline citations like [1], [2, 3], or [4], [6], [8] into deduplicated [filename, p.N] links. */
 function linkifyCitations(markdown: string, sources?: SourceCitation[]): string {
   if (!sources || sources.length === 0) return markdown;
   return markdown.replace(
-    /(^|[^\[!])\[(\d{1,2}(?:\s*,\s*\d{1,2})*)\](?!\()/g,
-    (match, prefix, groupStr: string) => {
-      const nums = groupStr
-        .split(",")
-        .map((s) => Number(s.trim()))
+    /(^|[^\[!])(\[\d{1,2}(?:\s*,\s*\d{1,2})*\](?:\s*,\s*\[\d{1,2}(?:\s*,\s*\d{1,2})*\])*)(?!\()/g,
+    (match, prefix: string, cluster: string) => {
+      const numMatches = cluster.match(/\d{1,2}/g) ?? [];
+      const nums = numMatches
+        .map((s) => Number(s))
         .filter((n) => Number.isFinite(n) && n >= 1 && n <= sources.length);
 
       if (nums.length === 0) return match;
@@ -816,7 +816,7 @@ export default function ChatInterface() {
                                 href={href}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="mx-0.5 inline-block rounded bg-blue-500/12 px-1.5 py-0.5 text-[11px] font-medium text-blue-600 no-underline transition-colors hover:bg-blue-500/20 hover:underline dark:text-blue-400"
+                                className="mr-1 inline-block rounded bg-blue-500/12 px-1.5 py-0.5 text-[11px] font-medium text-blue-600 no-underline transition-colors hover:bg-blue-500/20 hover:underline dark:text-blue-400"
                                 {...props}
                               >
                                 {children}
