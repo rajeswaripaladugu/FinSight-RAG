@@ -1,0 +1,156 @@
+{
+  "version": 2,
+  "format": "compact-int8-gz",
+  "embedding_model": "gemini-embedding-001",
+  "dimensions": 256,
+  "normalized": true,
+  "num_chunks": 23116,
+  "documents": [
+    {
+      "filename": "agel_FY18.pdf",
+      "company_name": "Adani Green Energy Limited (AGEL)",
+      "period": "FY18",
+      "total_pages": 168,
+      "text_pages": 161,
+      "ocr_pages": 3,
+      "chunks": 816,
+      "size_bytes": 2933395
+    },
+    {
+      "filename": "agel_FY19.pdf",
+      "company_name": "Adani Green Energy Limited (AGEL)",
+      "period": "FY19",
+      "total_pages": 248,
+      "text_pages": 238,
+      "ocr_pages": 8,
+      "chunks": 1231,
+      "size_bytes": 4961462
+    },
+    {
+      "filename": "agel_FY20.pdf",
+      "company_name": "Adani Green Energy Limited (AGEL)",
+      "period": "FY20",
+      "total_pages": 141,
+      "text_pages": 140,
+      "ocr_pages": 1,
+      "chunks": 1397,
+      "size_bytes": 5240313
+    },
+    {
+      "filename": "agel_FY21.pdf",
+      "company_name": "Adani Green Energy Limited (AGEL)",
+      "period": "FY21",
+      "total_pages": 411,
+      "text_pages": 399,
+      "ocr_pages": 9,
+      "chunks": 1786,
+      "size_bytes": 11609734
+    },
+    {
+      "filename": "agel_FY22.pdf",
+      "company_name": "Adani Green Energy Limited (AGEL)",
+      "period": "FY22",
+      "total_pages": 540,
+      "text_pages": 535,
+      "ocr_pages": 4,
+      "chunks": 2241,
+      "size_bytes": 24476111
+    },
+    {
+      "filename": "agel_FY23.pdf",
+      "company_name": "Adani Green Energy Limited (AGEL)",
+      "period": "FY23",
+      "total_pages": 607,
+      "text_pages": 605,
+      "ocr_pages": 2,
+      "chunks": 2598,
+      "size_bytes": 7899468
+    },
+    {
+      "filename": "agel_FY24.pdf",
+      "company_name": "Adani Green Energy Limited (AGEL)",
+      "period": "FY24",
+      "total_pages": 602,
+      "text_pages": 597,
+      "ocr_pages": 4,
+      "chunks": 2684,
+      "size_bytes": 13877936
+    },
+    {
+      "filename": "agel_FY25.pdf",
+      "company_name": "Adani Green Energy Limited (AGEL)",
+      "period": "FY25",
+      "total_pages": 584,
+      "text_pages": 583,
+      "ocr_pages": 0,
+      "chunks": 3116,
+      "size_bytes": 12370520
+    },
+    {
+      "filename": "agel_Q4-FY25.pdf",
+      "company_name": "Adani Green Energy Limited (AGEL)",
+      "period": "Q4-FY25",
+      "total_pages": 50,
+      "text_pages": 25,
+      "ocr_pages": 25,
+      "chunks": 217,
+      "size_bytes": 3448273
+    },
+    {
+      "filename": "renew_FY22.pdf",
+      "company_name": "ReNew Energy Global PLC (ReNew)",
+      "period": "FY22",
+      "total_pages": 238,
+      "text_pages": 237,
+      "ocr_pages": 1,
+      "chunks": 1359,
+      "size_bytes": 2458174
+    },
+    {
+      "filename": "renew_FY23.pdf",
+      "company_name": "ReNew Energy Global PLC (ReNew)",
+      "period": "FY23",
+      "total_pages": 245,
+      "text_pages": 245,
+      "ocr_pages": 0,
+      "chunks": 1387,
+      "size_bytes": 11455541
+    },
+    {
+      "filename": "renew_FY24.pdf",
+      "company_name": "ReNew Energy Global PLC (ReNew)",
+      "period": "FY24",
+      "total_pages": 244,
+      "text_pages": 237,
+      "ocr_pages": 0,
+      "chunks": 1411,
+      "size_bytes": 5572193
+    },
+    {
+      "filename": "waree_FY23.pdf",
+      "company_name": "Waaree Energies Limited (Waaree)",
+      "period": "FY23",
+      "total_pages": 292,
+      "text_pages": 288,
+      "ocr_pages": 3,
+      "chunks": 1436,
+      "size_bytes": 5989285
+    },
+    {
+      "filename": "waree_FY24.pdf",
+      "company_name": "Waaree Energies Limited (Waaree)",
+      "period": "FY24",
+      "total_pages": 348,
+      "text_pages": 345,
+      "ocr_pages": 1,
+      "chunks": 1437,
+      "size_bytes": 9821111
+    }
+  ],
+  "files": {
+    "chunks": "chunks.json.gz",
+    "embeddings": "embeddings.int8.bin",
+    "scales": "scales.f32.bin"
+  },
+  "created_at": "2026-12-17T09:38:33.238023+00:00"
+}
