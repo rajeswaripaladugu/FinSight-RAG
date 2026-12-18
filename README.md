@@ -2,7 +2,7 @@
 
 A production-ready, multi-modal Retrieval-Augmented Generation (RAG) system for querying corporate financial filings (annual reports, quarterly results, balance sheets, income statements, cash flow statements, and scanned tables/images) with page-level citations and `TEXT` vs. `OCR` provenance badges.
 
-**Live Demo URL:** `[https://web-rho-nine-z8e9x3gkbd.vercel.app/]`
+**Live Demo URL:** https://web-rho-nine-z8e9x3gkbd.vercel.app/
 
 ---
 
